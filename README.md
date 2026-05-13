@@ -1,2 +1,2 @@
 # logo
-Logo empresarian de jada
+Logo empresarial de jada
